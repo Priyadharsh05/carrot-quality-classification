@@ -24,6 +24,12 @@ carrot_quality.py
 carrot_quality_model.keras
 accuracy_plot.png
 
+## Results
+The model was trained using carrot image data and achieved **98% classification accuracy**.
+
+### Accuracy Plot
+![Model Accuracy](accuracy_plot.png)
+
 ## Author
 Priyadharshini K  
 MCA Student | AI & Machine Learning Enthusiast
